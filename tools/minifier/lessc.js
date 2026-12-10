@@ -2,7 +2,7 @@
 var
 	fs = require("fs"),
 	path = require("path"),
-	walker = require("walker"),
+	walker = require("./walker"),
 	nopt = require("nopt"),
 	less = require("less");
 

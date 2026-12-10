@@ -26,7 +26,7 @@ var pushChunkFile = function(inType, inFile) {
 module.exports = {
 	init: function(inEnyoPath, inLibPath, inMapFrom, inMapTo) {
 		// Always use the Enyo loader that comes with _this_ walker
-		script(path.join(__dirname, "..", "..", "..", "..", "enyo", "loader.js"));
+		script(path.join(__dirname, "..", "..", "loader.js"));
 		enyo.path.addPaths({
 			enyo: inEnyoPath,
 			lib: inLibPath
